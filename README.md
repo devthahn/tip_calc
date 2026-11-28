@@ -153,7 +153,7 @@ Do not commit real credentials. Use local environment configuration or the Verce
 The currency service requests the latest USD/KRW exchange rate from:
 
 ```text
-https://api.frankfurter.app/latest?from=USD&to=KRW
+https://api.frankfurter.dev/v1/latest?from=USD&to=KRW
 ```
 
 ### Location Services

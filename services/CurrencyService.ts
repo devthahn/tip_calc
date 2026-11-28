@@ -1,6 +1,6 @@
 export const getExchangeRate = async (from: string, to: string): Promise<number> => {
     try {
-        const response = await fetch(`https://api.frankfurter.app/latest?from=${from}&to=${to}`);
+        const response = await fetch(`https://api.frankfurter.dev/v1/latest?from=${from}&to=${to}`);
         if (!response.ok) {
             throw new Error(`Error fetching exchange rate: ${response.statusText}`);
         }
